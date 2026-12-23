@@ -1,0 +1,36 @@
+.tiptap-document { min-height: 65vh; outline: none; color: var(--ink); font-size: 15px; line-height: 1.75; }
+.tiptap-document > :first-child { margin-top: 0; }
+.tiptap-document p { margin: 0 0 1em; }
+.tiptap-document h1, .tiptap-document h2, .tiptap-document h3, .tiptap-document h4 { color: var(--ink); font-family: Manrope, "DM Sans", sans-serif; line-height: 1.3; }
+.tiptap-document h1 { margin: 0 0 1em; font-size: 2rem; }
+.tiptap-document h2 { margin: 1.7em 0 .65em; font-size: 1.5rem; }
+.tiptap-document h3 { margin: 1.4em 0 .55em; font-size: 1.2rem; }
+.tiptap-document ul, .tiptap-document ol { padding-left: 1.6em; margin: .7em 0 1em; }
+.tiptap-document blockquote { margin: 1.2em 0; padding: 10px 16px; border-left: 3px solid var(--primary); background: var(--lavender); color: var(--muted); }
+.tiptap-document pre { overflow-x: auto; margin: 1.2em 0; padding: 16px; border-radius: 12px; background: #20232d; color: #f0f2f8; font: 13px/1.6 Consolas, monospace; }
+.tiptap-document code { border-radius: 4px; background: var(--subtle); padding: 2px 4px; font-family: Consolas, monospace; font-size: .9em; }
+.tiptap-document pre code { padding: 0; background: transparent; color: inherit; }
+.tiptap-document table { width: 100%; margin: 1em 0; border-collapse: collapse; table-layout: fixed; }
+.tiptap-document th, .tiptap-document td { min-width: 70px; padding: 8px 10px; border: 1px solid var(--border-strong); vertical-align: top; }
+.tiptap-document th { background: var(--lavender); font-weight: 700; }
+.tiptap-document .selectedCell:after { position: absolute; z-index: 2; background: color-mix(in srgb, var(--primary) 16%, transparent); content: ""; inset: 0; pointer-events: none; }
+.tiptap-document .column-resize-handle { position: absolute; top: 0; right: -2px; bottom: -2px; width: 4px; background: var(--primary); pointer-events: none; }
+.tiptap-document .tableWrapper { overflow-x: auto; }
+.tiptap-document ul[data-type="taskList"] { padding-left: 0; list-style: none; }
+.tiptap-document li[data-type="taskItem"] { display: flex; align-items: flex-start; gap: 8px; }
+.tiptap-document li[data-type="taskItem"] > label { flex: 0 0 auto; margin-top: .2em; }
+.tiptap-document li[data-type="taskItem"] > div { flex: 1; min-width: 0; }
+.tiptap-document img { display: block; max-width: 100%; height: auto; border-radius: 8px; }
+.tiptap-document hr { margin: 1.6em 0; border: 0; border-top: 1px solid var(--border-strong); }
+.tiptap-document a { color: var(--primary); text-decoration: underline; text-underline-offset: 2px; }
+.document-math { border-radius: 6px; cursor: pointer; }
+.document-math-inline { display: inline-block; padding: 0 2px; vertical-align: middle; }
+.document-math-block { display: block; overflow-x: auto; margin: 1.2em 0; padding: 10px; text-align: center; }
+.document-math.ProseMirror-selectednode { outline: 2px solid color-mix(in srgb, var(--primary) 44%, transparent); }
+.tiptap-document .is-empty:first-child:before { float: left; height: 0; color: var(--muted); content: attr(data-placeholder); pointer-events: none; }
+.tiptap-document p.is-empty:first-child:before { content: attr(data-placeholder); }
+@media (max-width: 680px) {
+  .tiptap-document { min-height: 55vh; font-size: 14px; }
+  .tiptap-document h1 { font-size: 1.6rem; }
+  .tiptap-document h2 { font-size: 1.3rem; }
+}

@@ -1,0 +1,9 @@
+Flask
+faster-whisper
+av>=14,<19
+numpy
+openai
+python-dotenv
+requests
+sounddevice
+pytest
